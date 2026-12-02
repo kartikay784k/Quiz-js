@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Quiz Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>JavaScript Quiz Game</h1>
+    <p>Answer the questions in the pop-up boxes. Press the button to begin.</p>
+    <button id="startBtn">Start Quiz</button>
+    <p class="hint">Tip: press F12 to see the final score in the console too.</p>
+  </main>
+
+  <script src="quiz.js"></script>
+  <script>
+    document.getElementById("startBtn").addEventListener("click", runQuiz);
+  </script>
+</body>
+</html>
